@@ -69,6 +69,8 @@ Dependencies of the CubePDF Page are as follows.
 
 ## History
 
+* 2026-12-08 version 5.2.0
+    - Update iText to 9.8.1.1.
 * 2026-10-23 version 5.1.8
     - Update iText to 9.8.0.
 * 2026-08-06 version 5.1.7
